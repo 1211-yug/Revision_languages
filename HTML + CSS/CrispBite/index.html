@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CrispBite</title>
+
+    <!-- icon link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- css link -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="site-header">
+        <div class="container nav-wrap">
+
+            <a class="brand" href="#home" aria-label="CrispBite home">
+                <span class="brand-mark">C<span>✦</span></span>
+                <span class="crisp">crisp<span class="brand-red">bite</span>
+                    <small>GOOD FOOD, GOOD MOOD</small>
+                </span>
+            </a>
+
+            <input class="nav-toggle" type="checkbox" id="nav-toggle">
+
+            <label class="menu-toggle" for="nav-toggle">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="menu-bar"></span><span class="menu-bar"></span><span class="menu-bar"></span>
+            </label>
+
+            <nav id="main-navigation" aria-label="Main navigation">
+                <a class="active home" href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <form class="search-form" role="search" action="#menu" method="get">
+                    <label class="sr-only" for="menu-search">Search the menu</label>
+                    <input id="menu-search" type="search" name="q" placeholder="Search menu">
+
+                    <button type="submit" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                    
+                </form>
+                <a class="header-link cart-link" href="#cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>Cart</span>
+                </a>
+                <a class="header-link signup-link" href="#signup">Sign up</a>
+                <a class="nav-cta" href="#menu">Order Now <span>↗</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main id="home">
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-shadow"></div>
+            <div class="container hero-content">
+                <div class="smtext light">MADE FRESH, SERVED WITH LOVE</div>
+                <h1>Explore Our<br><em>Menu</em></h1>
+                <p>Big flavours, fresh ingredients, and little moments of happiness in every bite.</p>
+                <a class="hero-button" href="#menu">Discover the menu <span>↓</span></a>
+            </div>
+            <div class="hero-note"><span>✦</span> GOOD FOOD IS ALWAYS A GOOD IDEA</div>
+        </section>
+
+        <section class="menu-section container" id="menu">
+
+            <div class="section-heading">
+                <div>
+                    <div class="smtext">SOMETHING FOR EVERY CRAVING</div>
+                    <h2>Our delicious <em>selection</em></h2>
+                    <p>Handcrafted favourites, made fresh just for you.</p>
+                </div>
+                <div class="heading-stamp" aria-hidden="true"><span>FRESH</span><b>✳</b><span>DAILY</span></div>
+            </div>
+
+            <!-- Menu Section -->
+            <div class="menu-layout">
+                <aside class="filters" aria-label="Menu filters">
+                    <form class="filter-form">
+                        <div class="filter-top">
+                            <h3>Filter menu</h3>
+                            <button type="reset">Clear all</button>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Categories</h4>
+                            <label class="check-row">
+                                <input type="checkbox" name="category" value="all" checked>
+                                <span>All Items</span><small>08</small>
+                            </label>
+                            <label class="check-row">
+                                <input type="checkbox" name="category" value="burgers">
+                                <span>Burgers</span><small>02</small>
+                            </label>
+                            <label class="check-row">
+                                <input type="checkbox" name="category" value="pizza">
+                                <span>Pizza</span><small>02</small>
+                            </label>
+                            <label class="check-row">
+                                <input type="checkbox" name="category" value="bowls">
+                                <span>Healthy bowls</span><small>02</small>
+                            </label>
+                            <label class="check-row">
+                                <input type="checkbox" name="category" value="sides">
+                                <span>Sides &amp; snacks</span><small>01</small>
+                            </label>
+                            <label class="check-row">
+                                <input type="checkbox" name="category" value="desserts">
+                                <span>Desserts</span><small>01</small>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Price range</h4>
+                            <label class="sr-only" for="price-range">Maximum price</label>
+                            <input class="price-range" id="price-range" type="range" name="price" min="99" max="699"
+                                value="499">
+                            <div class="price-values">
+                                <span>₹99</span>
+                                <span>₹699</span>
+                            </div>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Customer rating</h4>
+                            <label class="check-row">
+                                <input type="checkbox" name="rating" value="5">
+                                <span class="stars">★★★★★</span><small>5.0</small>
+                            </label>
+                            <label class="check-row">
+                                <input type="checkbox" name="rating" value="4">
+                                <span class="stars">★★★★☆ &amp; up</span><small>4.0+</small>
+                            </label>
+                            <label class="check-row">
+                                <input type="checkbox" name="rating" value="3">
+                                <span class="stars">★★★☆☆ &amp; up</span><small>3.0+</small>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Dietary options</h4>
+                            <label class="check-row">
+                                <input type="checkbox" name="diet" value="vegetarian">
+                                <span>Vegetarian</span><small class="diet-dot veg"></small>
+                            </label>
+                            <label class="check-row">
+                                <input type="checkbox" name="diet" value="non-vegetarian">
+                                <span>Non-vegetarian</span><small class="diet-dot nonveg"></small>
+                            </label>
+                            <label class="check-row">
+                                <input type="checkbox" name="diet" value="gluten-friendly">
+                                <span>Gluten friendly</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-promo">
+                            <span>✦ A LITTLE TREAT</span>
+                            <strong>Good food.<br>Great mood.</strong>
+                            <p>Made with fresh ingredients every day.</p>
+                        </div>
+                    </form>
+                </aside>
+
+                <!-- Products Section  -->
+                <div class="products-sec">
+
+                    <div class="toolbar">
+                        <p>Showing <strong>8 delicious items</strong></p>
+                        <label for="sort">sort by
+                            <select id="sort">
+                                <option>Popularity</option>
+                                <option>Price: low to high</option>
+                                <option>Price: high to low</option>
+                                <option>Top rated</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <div class="product-grid">
+
+                        <article class="product-card">
+                            <div class="product-photo">
+                                <img src="./assets/image/burger_image.avif"
+                                    alt="Classic smash burger with fresh toppings">
+                                <span class="badge bestseller">BESTSELLER</span>
+                                <button class="heart" type="button"
+                                    aria-label="Add Classic Smash Burger to favorites">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-type">
+                                    <span class="veg-icon"></span>BURGERS <span class="rating">★ 4.9 </span>
+                                </div>
+                                <h3>Classic Smash Burger</h3>
+                                <p>Juicy smashed patty, cheddar, crisp lettuce and our signature sauce. </p>
+                                <div class="product-bottom">
+                                    <strong>₹249</strong>
+                                    <button class="add-button" type="button">＋ Add</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-photo">
+                                <img src="./assets/image/bowl_image.avif"
+                                    alt="Classic smash burger with fresh toppings">
+                                <span class="badge1">FRESH FAVOURITE</span>
+                                <button class="heart" type="button">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-type">
+                                    <span class="veg-icon"></span>HEALTHY BOWLS<span class="rating">★ 4.5 </span>
+                                </div>
+                                <h3>Garden Glow Bowl</h3>
+                                <p>A colourful mix of greens, grains, avocado and house dressing.</p>
+                                <div class="product-bottom">
+                                    <strong>₹279</strong>
+                                    <button class="add-button" type="button">＋ Add</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-photo">
+                                <img src="./assets/image/pizza_image.avif"
+                                    alt="Classic smash burger with fresh toppings">
+                                <span class="badge1">CHEF'S PICK</span>
+                                <button class="heart" type="button"
+                                    aria-label="Add Classic Smash Burger to favorites">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-type">
+                                    <span class="veg-icon"></span>PIZAA <span class="rating">★ 4.3 </span>
+                                </div>
+                                <h3>Margherita Pizza</h3>
+                                <p>Classic tomato, creamy mozzarella, basil and a golden crust.</p>
+                                <div class="product-bottom">
+                                    <strong>₹329</strong>
+                                    <button class="add-button" type="button">＋ Add</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-photo">
+                                <img src="./assets/image/freis_image.avif"
+                                    alt="Classic smash burger with fresh toppings">
+                                <span class="badge1">PERFECT SIDE</span>
+                                <button class="heart" type="button"
+                                    aria-label="Add Classic Smash Burger to favorites">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-type">
+                                    <span class="veg-icon"></span>SIDES & SNACKS <span class="rating">★ 4.7 </span>
+                                </div>
+                                <h3>Golden Fries</h3>
+                                <p>Hot, crispy potato fries tossed with our secret seasoning.</p>
+                                <div class="product-bottom">
+                                    <strong>₹149</strong>
+                                    <button class="add-button" type="button">＋ Add</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-photo">
+                                <img src="./assets/image/brownie_image.avif"
+                                    alt="Classic smash burger with fresh toppings">
+                                <span class="badge1">SWEET TOOTH</span>
+                                <button class="heart" type="button">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-type">
+                                    <span class="veg-icon"></span>DESSERTS <span class="rating">★ 4.0 </span>
+                                </div>
+                                <h3>Chocolate Brownie Sundae</h3>
+                                <p>Warm chocolate brownie, cool vanilla scoop and rich fudge.</p>
+                                <div class="product-bottom">
+                                    <strong>₹199</strong>
+                                    <button class="add-button" type="button">＋ Add</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-photo">
+                                <img src="./assets/image/protein-bowl_image.avif"
+                                    alt="Classic smash burger with fresh toppings">
+                                <span class="badge1">LIGHT & LOVELY</span>
+                                <button class="heart" type="button">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-type">
+                                    <span class="nonveg-icon"></span>HEALTHY BOWLS<span class="rating">★ 4.7 </span>
+                                </div>
+                                <h3>Protein Power Bowl</h3>
+                                <p>JA satisfying bowl with fresh vegetables, protein and herby sauce.</p>
+                                <div class="product-bottom">
+                                    <strong>₹249</strong>
+                                    <button class="add-button" type="button">＋ Add</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-photo">
+                                <img src="./assets/image/Pizza-part-_image.avif"
+                                    alt="Classic smash burger with fresh toppings">
+                                <span class="badge1">CUSTOMER LOVE</span>
+                                <button class="heart" type="button">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-type">
+                                    <span class="veg-icon"></span>PIZZA <span class="rating">★ 4.6 </span>
+                                </div>
+                                <h3>Garden Party Pizza</h3>
+                                <p>Bell peppers, olives, onions and cheese on our house-made base. </p>
+                                <div class="product-bottom">
+                                    <strong>₹382</strong>
+                                    <button class="add-button" type="button">＋ Add</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-photo">
+                                <img src="./assets/image/Chicken-Burger_image.jpg"
+                                    alt="Classic smash burger with fresh toppings">
+                                <span class="badge1">SPICY</span>
+                                <button class="heart" type="button">♡</button>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-type">
+                                    <span class="nonveg-icon"></span>BURGERS<span class="rating">★ 4.1 </span>
+                                </div>
+                                <h3>Firecracker Chicken Burger</h3>
+                                <p>Crispy chicken, fiery house glaze, crunchy slaw and soft bun.</p>
+                                <div class="product-bottom">
+                                    <strong>₹299</strong>
+                                    <button class="add-button" type="button">＋ Add</button>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="contact">
+
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <a class="brand" href="#home" aria-label="CrispBite home"><span
+                        class="brand-mark">C<span>✦</span></span><span>crisp<span
+                            class="brand-red">bite</span><small>GOOD FOOD, GOOD MOOD</small></span></a>
+                <p>Good food brings pepole together. <br> We're happy you're here.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Explore</h4>
+                <a class="footer-link" href="#home">Home</a>
+                <a class="footer-link" href="#menu">Our Menu</a>
+                <a class="footer-link" href="#about">Our Story</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Get in touch</h4>
+                <a class="footer-link" href="mailto:crispbite12@gmail.com">crispbite12@gmail.com</a>
+                <a class="footer-link" href="tel:+911234567890">+91 12345 67890</a>
+                <span class="footer-location">Surat, Gujarat, India</span>
+            </div>
+
+            <div class="footer-column footer-hours">
+                <h4>Come hungry</h4>
+                <p>Every day<br>10:00 AM – 11:00 PM</p>
+                <a class="footer-link footer-order" href="#menu">Explore menu ↗</a>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>&copy; 2025 CrispBite. All rights reserved.</span>
+            <span>Made fresh with <b>&hearts;</b> in India</span>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
